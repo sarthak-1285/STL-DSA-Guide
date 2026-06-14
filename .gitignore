@@ -1,0 +1,21 @@
+# Binaries
+bin/
+*.o
+*.out
+*.exe
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled
+*.so
+*.a
+*.dylib
